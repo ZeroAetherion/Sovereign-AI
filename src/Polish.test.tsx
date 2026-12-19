@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 // UI polish: color themes (saved and restored), the System drawer tab, PowerShell syntax
 // colors, markdown tables, runtime badges and the version tag. Same harness as the others.
 import { StrictMode } from "react";

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 // Smoke tests for the main window. The Tauri bridge is mocked (src/test/tauri.ts); every
 // test also fails on any console error/warning or unhandled error (src/test/setup.ts).
 import { StrictMode } from "react";

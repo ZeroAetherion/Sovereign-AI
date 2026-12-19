@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 //! The notification-area (tray) icon. Closing the main window hides Sovereign here instead
 //! of quitting (unless "Close to tray" is off in Settings). The hidden window's webview is
 //! parked (see [`crate::graphics::park`]) so it stops rendering while hidden.

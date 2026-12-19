@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 //! Phase 1: elevation status and the elevated PowerShell engine.
 //!
 //! Scripts are run by a fixed bootstrap passed as `-EncodedCommand`; the script itself is

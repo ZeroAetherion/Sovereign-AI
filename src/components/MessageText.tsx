@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 // Renders assistant text with fenced code blocks, inline code and markdown tables. Built from
 // React elements only (never innerHTML), so model output can never inject markup or script.
 import { Fragment } from "react";

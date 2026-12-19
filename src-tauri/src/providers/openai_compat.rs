@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 //! Any OpenAI-compatible `/chat/completions` endpoint with server-sent-event streaming:
 //! xAI (Grok, `https://api.x.ai/v1`), OpenAI itself, local Ollama (`http://localhost:11434/v1`), LM Studio, vLLM, and others.
 

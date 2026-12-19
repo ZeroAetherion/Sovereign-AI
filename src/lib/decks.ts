@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 // Workload Profile decks: one-click starting points tailored to the probed hardware.
 // Every action is a prompt for the AI, so whatever it runs still goes through the safety tier.
 import type { GpuInfo, HardwareProfile } from "./api";

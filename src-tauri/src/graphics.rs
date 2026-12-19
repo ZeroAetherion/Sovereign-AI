@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 //! Keeping Sovereign off the gaming GPU.
 //!
 //! Sovereign's UI is WebView2. Its pixels are drawn by a WebView2 **GPU process**

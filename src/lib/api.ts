@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 // Typed bridge to the Rust backend (src-tauri/src). Keep in sync with the serde types there.
 import { invoke } from "@tauri-apps/api/core";
 

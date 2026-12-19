@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 //! API keys at rest, encrypted with Windows DPAPI (`CryptProtectData`).
 //!
 //! DPAPI ties the ciphertext to the signed-in Windows user: another account on the machine,

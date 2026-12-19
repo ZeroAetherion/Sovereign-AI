@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 fn main() {
     // Embed the requireAdministrator manifest through tauri-build's own Windows resource step.
     // tauri-build already compiles a resource file (icon, version info, manifest); a second

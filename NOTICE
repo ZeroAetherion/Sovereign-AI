@@ -1,0 +1,66 @@
+Sovereign AI
+Copyright (c) 2026 Bobby "Zero" Spicer and The Sovereign AI Project Developers
+https://github.com/ZeroAetherion/Sovereign-AI
+
+Sovereign AI is licensed under the Mozilla Public License, version 2.0
+(LICENSE). See LICENSING.md for details.
+
+  This Source Code Form is subject to the terms of the Mozilla Public
+  License, v. 2.0. If a copy of the MPL was not distributed with this
+  file, You can obtain one at https://mozilla.org/MPL/2.0/.
+
+"Sovereign AI", "Sovereign OS", "Aetherion", "Sovereign Browser",
+"Sovereign Void", "Sovereign Studio", "Nova", "Echo", "Origin1985",
+"ZeroAetherion", the Crown Logo and the Runic Logo are trademarks of
+Bobby "Zero" Spicer. The license above grants no rights in them. Modified
+versions must be renamed; see TRADEMARKS.md.
+
+
+Third-party software
+--------------------
+
+This product includes software developed by other parties. Their copyright
+notices and license headers are kept unchanged.
+
+Tauri (tauri, tauri-build, tauri-plugin-*, @tauri-apps/api,
+@tauri-apps/plugin-opener)
+  Copyright (c) 2017-2026 Tauri Programme within The Commons Conservancy.
+  Licensed under the MIT License or the Apache License, version 2.0.
+  https://tauri.app
+
+React and React DOM
+  Copyright (c) Meta Platforms, Inc. and affiliates.
+  Licensed under the MIT License.
+  https://react.dev
+
+SQLite (compiled in through the rusqlite and libsqlite3-sys crates)
+  SQLite is in the public domain. https://sqlite.org/copyright.html
+  rusqlite and libsqlite3-sys: Copyright (c) 2014-2026 The rusqlite
+  developers, MIT License.
+
+windows-rs (windows, windows-sys) and webview2-com
+  Copyright (c) Microsoft Corporation and contributors.
+  Licensed under the MIT License or the Apache License, version 2.0.
+
+Other Rust crates and npm packages
+  Resolved in src-tauri/Cargo.lock and package-lock.json, never vendored.
+  Each keeps its own license; deny.toml lists the licenses allowed.
+
+Sovereign AI contains no code from the Aetherion kernel or from Sovereign OS,
+and does not link to them.
+
+
+Other parties' trademarks
+-------------------------
+
+Anthropic and Claude are trademarks of Anthropic, PBC. Google, Gemini and
+Antigravity are trademarks of Google LLC. xAI and Grok are trademarks of
+X.AI Corp. OpenAI is a trademark of OpenAI OpCo, LLC. Ollama is a trademark
+of Ollama, Inc. Microsoft, Windows, PowerShell and WebView2 are trademarks of
+the Microsoft group of companies. NVIDIA, AMD and Intel are trademarks of
+their respective owners.
+
+These names are used only to identify the services and hardware Sovereign AI
+works with. Sovereign AI is an independent project: it is not affiliated
+with, sponsored by or endorsed by any of these companies. Using a provider
+through Sovereign AI is subject to that provider's own terms.

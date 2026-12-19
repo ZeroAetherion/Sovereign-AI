@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 // Phase 3 UI: model menus with a working Default reset, saved chats, workload decks, the
 // Quick Box hand-off and window, and the audit log. Same harness as App.test.tsx: the Tauri
 // bridge is mocked and any console error or unhandled error fails the test.

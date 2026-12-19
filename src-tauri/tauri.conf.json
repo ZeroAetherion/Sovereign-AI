@@ -71,6 +71,10 @@
   "bundle": {
     "active": true,
     "targets": ["nsis"],
+    "publisher": "Bobby \"Zero\" Spicer",
+    "copyright": "Copyright (c) 2026 Bobby \"Zero\" Spicer. Licensed under MPL-2.0.",
+    "license": "MPL-2.0",
+    "homepage": "https://github.com/ZeroAetherion/Sovereign-AI",
     "windows": {
       "nsis": {
         "installMode": "perMachine",

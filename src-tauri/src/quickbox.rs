@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 //! The Quick Box: a frameless, acrylic, Windows 11 search-style pill that floats just above
 //! the taskbar. **Alt + Space** (or Ctrl + Alt + Space if another app, such as PowerToys
 //! Run, already owns Alt + Space) toggles it from anywhere. Typing a question and pressing

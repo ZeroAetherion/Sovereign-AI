@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 //! Claude through the Claude Code CLI, using the account it is signed in with.
 //!
 //! Runs `claude -p --output-format stream-json --include-partial-messages` with every

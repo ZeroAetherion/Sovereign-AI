@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 //! Quick, non-destructive self-test, runnable from the UI (Self-test button) or the command
 //! line (`sovereign-ai.exe --self-test`, or `npm run self-test`).
 //!

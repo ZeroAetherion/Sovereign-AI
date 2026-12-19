@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 //! Gemini, two ways, both with Google Search grounding:
 //!
 //! 1. **Google Antigravity CLI (`agy`)**, signed in with a personal Google account. Runs

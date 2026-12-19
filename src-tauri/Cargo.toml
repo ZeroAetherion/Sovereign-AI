@@ -1,8 +1,11 @@
 [package]
 name = "sovereign-ai"
 version = "0.1.0"
-description = "A Tauri App"
-authors = ["you"]
+description = "Sovereign AI: Windows 11 system companion and multi-AI orchestrator"
+authors = ["Bobby \"Zero\" Spicer"]
+license = "MPL-2.0"
+repository = "https://github.com/ZeroAetherion/Sovereign-AI"
+publish = false
 edition = "2024"
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html

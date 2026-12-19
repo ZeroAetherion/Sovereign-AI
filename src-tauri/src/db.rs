@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 //! Local persistence: `%LOCALAPPDATA%\SovereignAI\sovereign.db` (SQLite).
 //!
 //! - **threads / messages**: saved chats. The orchestrator writes each user message,

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 //! Hardware-agnostic telemetry: probes whatever Windows PC Sovereign runs on, so the AI and
 //! the workload decks can adapt to it (a gaming rig, a home server, an editing workstation,
 //! a thin laptop).

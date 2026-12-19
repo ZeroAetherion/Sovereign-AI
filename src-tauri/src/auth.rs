@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 //! Provider sign-in: detecting existing sessions and one-click browser logins.
 //!
 //! - Claude: `claude auth status --json` (Claude Code keeps its session in `~/.claude/`).

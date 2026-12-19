@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 // A small PowerShell tokenizer for syntax colors. It only splits text into typed pieces;
 // rendering builds React elements from them (never innerHTML), so it is safe on model output.
 

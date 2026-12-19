@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 //! 3-tier safety gate for AI-triggered PowerShell commands.
 //!
 //! Every command an AI proposes goes through [`execute_gated`]:

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 import { Component, type ErrorInfo, type ReactNode } from "react";
 
 /** Keeps a rendering bug from blanking the whole window; offers a reload instead. */

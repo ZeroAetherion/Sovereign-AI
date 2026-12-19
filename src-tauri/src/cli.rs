@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 //! Locating and running the AI command-line tools (Claude Code, Antigravity, Ollama).
 //!
 //! npm installs a CLI as a `.cmd` shim. Spawning the shim puts `cmd.exe` in the middle,

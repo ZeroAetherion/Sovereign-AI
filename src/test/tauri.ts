@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 // In-memory stand-in for the Tauri bridge: `invoke` answers from per-command handlers and
 // `listen` registers real handlers that tests drive with `tauri.emit(...)`.
 import { vi } from "vitest";

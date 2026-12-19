@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 //! Pluggable AI providers.
 //!
 //! Every backend implements [`AiProvider`]: it receives a system prompt plus the

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 //! Server-sent events: splits an HTTP byte stream into the payloads of its `data:` lines.
 
 #[derive(Default)]

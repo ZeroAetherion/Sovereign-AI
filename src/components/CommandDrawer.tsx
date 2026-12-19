@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { STATUS_LABEL, api, type AuditEntry, type Proposal, type ProposalStatus, type RunOutcome } from "../lib/api";
 import { ago } from "../lib/format";

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 //! Start Sovereign, elevated and in the tray, when anyone signs in to Windows.
 //!
 //! Sovereign's manifest requires administrator rights, and Windows never elevates entries in

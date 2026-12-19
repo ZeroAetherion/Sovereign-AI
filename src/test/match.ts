@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 // Text matchers for markup that splits text into styled pieces.
 import type { MatcherFunction } from "@testing-library/react";
 

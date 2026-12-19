@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 //! Saved provider configuration: `%APPDATA%\com.sovereign.ai\providers.json`.
 //!
 //! API keys are stored only as DPAPI ciphertext ([`crate::secrets`]); the decrypted values

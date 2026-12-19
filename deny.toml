@@ -1,0 +1,51 @@
+# Copyright (c) 2026 Bobby "Zero" Spicer
+# SPDX-License-Identifier: MPL-2.0
+#
+# cargo-deny configuration: the license and source gate for Sovereign AI's Rust dependencies.
+#   cargo install cargo-deny --locked
+#   cargo deny --manifest-path src-tauri/Cargo.toml check licenses
+# cargo-deny finds this file by walking up from src-tauri/. See LICENSING.md.
+
+[graph]
+# Sovereign AI ships for Windows only; macOS/Linux-only crates of Tauri are not in the product.
+targets = ["x86_64-pc-windows-msvc", "aarch64-pc-windows-msvc"]
+all-features = false
+
+[licenses]
+# Only these licenses are accepted. A crate offered under a choice of licenses passes when any one
+# of its choices is on this list (for example `MIT OR Apache-2.0 OR LGPL-2.1-or-later` is used
+# under MIT).
+#
+# Everything not listed is refused, in particular: GPL-2.0, GPL-3.0, AGPL-3.0, LGPL (as the only
+# choice), SSPL-1.0, BUSL-1.1 and other copyleft or source-available licenses. (cargo-deny 0.16+
+# has no separate deny list: anything outside `allow` fails the check.)
+allow = [
+    "MIT",
+    "MIT-0",
+    "Apache-2.0",
+    "Apache-2.0 WITH LLVM-exception",
+    "MPL-2.0",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "0BSD",
+    "ISC",
+    "Zlib",
+    "Unicode-3.0",
+    "CC0-1.0",
+    "Unlicense",
+]
+confidence-threshold = 0.93
+
+[licenses.private]
+# The sovereign-ai crate itself is checked by its manifest (`license = "MPL-2.0"`), not here.
+ignore = true
+
+[bans]
+multiple-versions = "allow"
+wildcards = "deny"
+allow-wildcard-paths = true
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
+allow-registry = ["https://github.com/rust-lang/crates.io-index"]

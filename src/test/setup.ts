@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 // Runs before every test file: mocks the Tauri bridge, fills jsdom gaps the way WebView2
 // behaves, and fails any test that logs a console error/warning or throws unhandled.
 import { afterEach, beforeEach, expect, vi } from "vitest";

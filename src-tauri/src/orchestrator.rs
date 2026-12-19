@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 //! The chat loop: provider replies stream to the UI on `ai://stream`, and any commands the
 //! AI proposes run through the safety gate, with their results fed back to the AI.
 //!

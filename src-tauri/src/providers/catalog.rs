@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 //! Model menus. Every provider's menu starts with **Default (Auto / Latest Flagship)**,
 //! stored as an empty model: Sovereign then sends no `--model` to agy or claude (each CLI
 //! picks its own current flagship) and, for xAI, uses the newest flagship Grok it knows of.

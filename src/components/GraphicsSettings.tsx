@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 import { useEffect, useState } from "react";
 import { api, type GpuMode, type GraphicsStatus } from "../lib/api";
 

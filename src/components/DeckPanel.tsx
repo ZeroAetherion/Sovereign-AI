@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 import type { HardwareProfile, LiveMetrics } from "../lib/api";
 import { deckActions, deckWorkflows, type Deck, type DeckWorkflow } from "../lib/decks";
 import { bytes, percent } from "../lib/format";

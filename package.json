@@ -3,6 +3,13 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
+  "description": "Sovereign AI: Windows 11 system companion and multi-AI orchestrator",
+  "license": "MPL-2.0",
+  "author": "Bobby \"Zero\" Spicer",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZeroAetherion/Sovereign-AI.git"
+  },
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
@@ -10,7 +17,9 @@
     "tauri": "tauri",
     "self-test": "cargo run --manifest-path src-tauri/Cargo.toml -- --self-test",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "check:spdx": "cargo test --manifest-path src-tauri/Cargo.toml --test spdx_headers",
+    "check:licenses": "cargo deny --manifest-path src-tauri/Cargo.toml check licenses"
   },
   "dependencies": {
     "@tauri-apps/api": "^2",

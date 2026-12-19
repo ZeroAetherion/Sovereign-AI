@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 // Color themes. A theme is only a data-theme attribute on <html>; every color lives in App.css
 // as CSS variables, so switching is instant, needs no inline styles (strict CSP), and both
 // windows (workspace and Quick Box) follow the same saved choice.

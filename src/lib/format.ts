@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 // Small display helpers shared by the workspace and the Quick Box.
 
 export function bytes(n: number): string {

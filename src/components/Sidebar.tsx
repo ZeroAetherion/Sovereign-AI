@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 import { useState } from "react";
 import type { ThreadSummary } from "../lib/api";
 import { DECKS, type DeckId } from "../lib/decks";

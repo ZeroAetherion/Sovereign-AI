@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 import { useEffect, useState } from "react";
 import { getVersion } from "@tauri-apps/api/app";
 import { TIERS, type AdminStatus, type ProviderId, type ProviderStatus, type QuickBoxStatus, type SafetyTier } from "../lib/api";

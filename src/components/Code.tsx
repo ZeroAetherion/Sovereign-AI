@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 import { Fragment, useMemo } from "react";
 import { tableRoles, tokenizePowerShell } from "../lib/highlight";
 import type { ConsoleLine } from "../App";

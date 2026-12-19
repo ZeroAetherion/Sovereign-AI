@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Bobby "Zero" Spicer
+// SPDX-License-Identifier: MPL-2.0
+
 // Sovereign's own vector marks. Colors come from the theme through CSS classes (App.css),
 // so every icon follows the active theme and glows with it.
 import { useId, type ReactNode } from "react";
